@@ -4,3 +4,5 @@ Ajout de la fonctionnalité 2 (branche feature1).
 
 Ajout de la fonctionnalité 1.
  main
+
+Ligne modifiée par B.
