@@ -1,2 +1,6 @@
 Version initiale de l'application.
+ feature1
+Ajout de la fonctionnalité 2 (branche feature1).
+
 Ajout de la fonctionnalité 1.
+ main
