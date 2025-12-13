@@ -1,2 +1,1 @@
-Version initiale de l'application.
-Ajout de la fonctionnalité 2 (branche feature1).
+Ligne modifiée par A.
